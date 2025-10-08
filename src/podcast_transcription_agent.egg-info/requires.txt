@@ -1,0 +1,17 @@
+dspy-ai>=2.5.12
+faster-whisper>=0.10.0
+torch>=2.2.0
+pydub>=0.25.1
+soundfile>=0.12.1
+numpy>=1.24.0
+scipy>=1.10.0
+pyyaml>=6.0.0
+typer>=0.9.0
+jiwer>=3.0.3
+sacrebleu>=2.4.2
+pandas>=2.1.0
+
+[dev]
+pytest>=7.4.0
+ruff>=0.1.5
+mypy>=1.7.0

@@ -1,0 +1,29 @@
+transcription:
+  model_size: large-v2
+  language_detection: true
+  beam_size: 5
+  vad_threshold: 0.01
+  diarization: false
+
+chunking:
+  max_duration: 120.0
+  max_chars: 1600
+  strategy: semantic
+  interactive: false
+
+synthesis:
+  index_tts_checkpoint: index_tts_2
+  speaker_embedding_cache: ./cache/embeddings
+  sample_rate: 22050
+  voice_guidance: 0.85
+  reference_strategy: chunk_audio
+
+verification:
+  wer_threshold: 0.25
+  bleu_threshold: 0.55
+  cer_threshold: 0.22
+  auto_retry: true
+  retry_limit: 1
+
+output_root: ./artifacts
+tmp_dir: ./tmp
